@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="kP1pK_w~dnCREZY~G@a@" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="mb,5QT[#P/T4bdFx._hX"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></statement></block><block type="device_button_event" id="nM_v0N5ya64s}(~uE?sD" x="327" y="7"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="device_show_leds" id="Aux7fI/r[c$mN{.IAEig"><field name="LEDS">`
+        . # . # . 
+        . . . . . 
+        . . . . . 
+        . # # # . 
+        # . . . #
+        `</field></block></statement></block><block type="device_button_event" id="ckK$jFxNtK/a9xfIU$Ek" x="119" y="334"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="music_playable_play" id="0{G3cONMD$eOpv;?x$.I"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_tone_playable" id="oC=WvowVi/jep[8P79kN"><value name="note"><shadow type="device_note" id="*5NprR1#4b2J(vPTA{AI"><field name="name">262</field></shadow></value><value name="duration"><shadow type="device_beat" id="F-H(DW=OfzIe^*d~m03^"><field name="fraction">BeatFraction.Whole</field></shadow></value></shadow><block type="music_tone_playable" id="JdXQ44(/:o~ifTDv)Xt4"><value name="note"><shadow type="device_note" id="b}$S[d8b@{hknP7jx.}V"><field name="name">988</field></shadow></value><value name="duration"><shadow type="device_beat" id="q)+kl$zTR*!?af?U7r@q"><field name="fraction">BeatFraction.Whole</field></shadow></value></block></value></block></statement></block></xml>
